@@ -1,0 +1,29 @@
+.main {
+    background-color: #f6f9fc;
+}
+
+h1 {
+    color: #0a3d62;
+}
+
+h2 {
+    color: #0a3d62;
+}
+
+.diagnosis-high {
+    color: white;
+    background-color: #e74c3c;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-align:center;
+}
+
+.diagnosis-low {
+    color: white;
+    background-color: #2ecc71;
+    padding: 12px;
+    border-radius: 6px;
+    font-weight: bold;
+    text-align:center;
+}

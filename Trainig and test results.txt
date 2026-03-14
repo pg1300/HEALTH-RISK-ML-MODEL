@@ -1,0 +1,216 @@
+
+--- Random Forest ---
+Accuracy: 0.88
+              precision    recall  f1-score   support
+
+           0       0.85      0.86      0.85        77
+           1       0.90      0.89      0.89       107
+
+    accuracy                           0.88       184
+   macro avg       0.87      0.87      0.87       184
+weighted avg       0.88      0.88      0.88       184
+
+Confusion Matrix:
+[[66 11]
+ [12 95]]
+
+--- Gradient Boosting ---
+Accuracy: 0.88
+              precision    recall  f1-score   support
+
+           0       0.85      0.87      0.86        77
+           1       0.90      0.89      0.90       107
+
+    accuracy                           0.88       184
+   macro avg       0.88      0.88      0.88       184
+weighted avg       0.88      0.88      0.88       184
+
+Confusion Matrix:
+[[67 10]
+ [12 95]]
+
+--- XGBoost ---
+Accuracy: 0.88
+              precision    recall  f1-score   support
+
+           0       0.84      0.87      0.85        77
+           1       0.90      0.88      0.89       107
+
+    accuracy                           0.88       184
+   macro avg       0.87      0.87      0.87       184
+weighted avg       0.88      0.88      0.88       184
+
+Confusion Matrix:
+[[67 10]
+ [13 94]]
+
+--- Ensemble (RF + GB + XGB) ---
+Accuracy: 0.89
+              precision    recall  f1-score   support
+
+           0       0.86      0.87      0.86        77
+           1       0.91      0.90      0.90       107
+
+    accuracy                           0.89       184
+   macro avg       0.88      0.88      0.88       184
+weighted avg       0.89      0.89      0.89       184
+
+Confusion Matrix:
+[[67 10]
+ [11 96]]
+
+Heart models saved.
+Training set after SMOTE: {0: 3790, 1: 3790}
+
+--- Random Forest ---
+Accuracy: 0.87
+              precision    recall  f1-score   support
+
+           0       0.96      0.90      0.93       943
+           1       0.15      0.30      0.20        54
+
+    accuracy                           0.87       997
+   macro avg       0.55      0.60      0.56       997
+weighted avg       0.91      0.87      0.89       997
+
+Confusion Matrix:
+[[850  93]
+ [ 38  16]]
+
+--- Gradient Boosting ---
+Accuracy: 0.78
+              precision    recall  f1-score   support
+
+           0       0.97      0.79      0.87       943
+           1       0.14      0.61      0.23        54
+
+    accuracy                           0.78       997
+   macro avg       0.56      0.70      0.55       997
+weighted avg       0.93      0.78      0.84       997
+
+Confusion Matrix:
+[[745 198]
+ [ 21  33]]
+
+--- XGBoost ---
+Accuracy: 0.84
+              precision    recall  f1-score   support
+
+           0       0.96      0.87      0.91       943
+           1       0.13      0.33      0.19        54
+
+    accuracy                           0.84       997
+   macro avg       0.54      0.60      0.55       997
+weighted avg       0.91      0.84      0.87       997
+
+Confusion Matrix:
+[[821 122]
+ [ 36  18]]
+
+--- Logistic Regression ---
+Accuracy: 0.60
+              precision    recall  f1-score   support
+
+           0       0.99      0.59      0.74       943
+           1       0.11      0.93      0.20        54
+
+    accuracy                           0.60       997
+   macro avg       0.55      0.76      0.47       997
+weighted avg       0.95      0.60      0.71       997
+
+Confusion Matrix:
+[[553 390]
+ [  4  50]]
+
+--- Ensemble (RF + GB + XGB + LR) ---
+Accuracy: 0.78
+              precision    recall  f1-score   support
+
+           0       0.98      0.78      0.87       943
+           1       0.16      0.74      0.26        54
+
+    accuracy                           0.78       997
+   macro avg       0.57      0.76      0.57       997
+weighted avg       0.94      0.78      0.84       997
+
+Confusion Matrix:
+[[734 209]
+ [ 14  40]]
+
+Stroke models saved.
+
+--- Random Forest ---
+Accuracy: 0.74
+              precision    recall  f1-score   support
+
+         0.0       0.76      0.69      0.73      7090
+         1.0       0.72      0.78      0.75      7049
+
+    accuracy                           0.74     14139
+   macro avg       0.74      0.74      0.74     14139
+weighted avg       0.74      0.74      0.74     14139
+
+Confusion Matrix:
+[[4914 2176]
+ [1550 5499]]
+
+--- Gradient Boosting ---
+Accuracy: 0.75
+              precision    recall  f1-score   support
+
+         0.0       0.78      0.71      0.74      7090
+         1.0       0.73      0.80      0.76      7049
+
+    accuracy                           0.75     14139
+   macro avg       0.76      0.75      0.75     14139
+weighted avg       0.76      0.75      0.75     14139
+
+Confusion Matrix:
+[[5066 2024]
+ [1444 5605]]
+
+--- XGBoost ---
+Accuracy: 0.76
+              precision    recall  f1-score   support
+
+         0.0       0.78      0.71      0.74      7090
+         1.0       0.73      0.80      0.77      7049
+
+    accuracy                           0.76     14139
+   macro avg       0.76      0.76      0.75     14139
+weighted avg       0.76      0.76      0.75     14139
+
+Confusion Matrix:
+[[5035 2055]
+ [1409 5640]]
+
+--- Logistic Regression ---
+Accuracy: 0.75
+              precision    recall  f1-score   support
+
+         0.0       0.76      0.73      0.74      7090
+         1.0       0.74      0.77      0.75      7049
+
+    accuracy                           0.75     14139
+   macro avg       0.75      0.75      0.75     14139
+weighted avg       0.75      0.75      0.75     14139
+
+Confusion Matrix:
+[[5156 1934]
+ [1623 5426]]
+
+--- Ensemble (RF + GB + XGB + LR) ---
+Accuracy: 0.75
+              precision    recall  f1-score   support
+
+         0.0       0.78      0.71      0.74      7090
+         1.0       0.73      0.79      0.76      7049
+
+    accuracy                           0.75     14139
+   macro avg       0.75      0.75      0.75     14139
+weighted avg       0.75      0.75      0.75     14139
+
+Confusion Matrix:
+[[5054 2036]
+ [1464 5585]]
+

@@ -1,0 +1,6 @@
+python -c "
+import streamlit_authenticator as stauth
+import yaml
+hashed = stauth.Hasher(['your_password_here']).generate()
+print(hashed[0])
+"
